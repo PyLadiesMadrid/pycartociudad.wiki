@@ -1,1 +1,1 @@
-Welcome to the pycartociudad wiki!
+[Guía hacktoberfest](https://github.com/PyLadiesMadrid/pycartociudad/wiki/Hacktoberfest)
